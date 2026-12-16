@@ -1,3 +1,0 @@
-{
-  "rewrites": [{ "source": "/b/:slug", "destination": "/api/b?slug=:slug" }]
-}
